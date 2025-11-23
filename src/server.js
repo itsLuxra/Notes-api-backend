@@ -10,7 +10,7 @@ const init = async () => {
   const notesService = new NotesService();
 
   const server = Hapi.server({
-    port: process.env.PORT,
+    port: 3000,
     host: process.env.NODE_ENV !== 'production' ? 'localhost' : process.env.HOST,
     routes: {
       cors: {
